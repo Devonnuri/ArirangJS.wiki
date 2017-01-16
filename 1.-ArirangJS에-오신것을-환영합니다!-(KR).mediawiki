@@ -1,4 +1,7 @@
-> 아리랑 아리랑 아라리요~
+<blockquote>
+아리랑 아리랑 아라리요~
+''<div align="right">한국 민요 아리랑의 도입부 -</div>''
+</blockquote>
 
 ArirangJS는 개발자 뎁온누리가 만든 마인크래프트 스크립팅 플러그인입니다.
 

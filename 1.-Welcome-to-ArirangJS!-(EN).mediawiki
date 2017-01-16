@@ -1,0 +1,15 @@
+<blockquote>
+Arirang Arirang Arariyo~
+''<div align="right">Introduction of Korean Folk Song, Arirang -</div>''
+</blockquote>
+
+ArirangJS is a Minecraft Scripting Plugin that made by Developer Devonnuri.
+
+As you can see in the name, You can develop based on Javascript.
+
+Like ModPE, one of the mods of Minecraft Pocket Edition, it was created with an engine called Rhino of Mozilla.
+
+So, You can develop easily using easy, concise, object-oriented language, which is the advantage of Javascript.
+
+<br/>
+This wiki explains how to use it and some methods you can use.

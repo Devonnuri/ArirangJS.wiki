@@ -1,3 +1,5 @@
+<h3 align="center">Contents</h3>
+<h4 align="center">목차</h4>
 * Korean(한국어)
 # [[1. ArirangJS에 오신것을 환영합니다! (KR)|ArirangJS에 오신것을 환영합니다!]]
 * English(영어)

@@ -54,6 +54,7 @@ ArirangJS 플러그인은 Craftbukkit, Spigot 둘 다 지원합니다!
 
 {|
 |[18:36:27 INFO]: [ArirangJS] ArirangJS was enabled successfully!
+|-
 |[18:36:27 INFO]: [ArirangJS] Arirang Arirang Arariyo~
 |}
 

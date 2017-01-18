@@ -33,8 +33,29 @@ ArirangJS 플러그인은 Craftbukkit, Spigot 둘 다 지원합니다!
 == 2. 버킷에 적용하기 ==
 
 {|
-|이 문서는 초보자를 위한 문서입니다. 플러그인을 버킷에 적용하는 방법을 모르시는 분들은 조용히 나가주세요!
+|이 문서는 초보자를 위한 문서입니다. 플러그인을 버킷에 적용하는 방법을 아시는 분들은 조용히 나가주세요!
 |}
 
 네 그럼 버킷에 적용을 시켜봅시다!
 
+<img src="https://drive.google.com/uc?export=view&id=0BzbVjE2RhwSOMjk4UUtsdEdORkk"/>
+
+이 사진은 제 서버의 사진입니다. 여기 보시면 plugins 라는 폴더가 있습니다.
+
+여기에 아까 다운로드 받은 파일을 넣어줍니다.
+
+그리고 서버를 시작하면 아래와 같은 ArirangJS라는 폴더가 생깁니다.
+
+<img src="https://drive.google.com/uc?export=view&id=0BzbVjE2RhwSON0hRc3pZV3VLLVk"/>
+
+여기에 작성한 스크립트를 넣어주시면 된답니다!
+
+그리고 명령 프롬프트 창에 이런식으로 출력되면 잘 적용이 된거랍니다~
+
+{|
+|[18:36:27 INFO]: [ArirangJS] ArirangJS was enabled successfully!
+|[18:36:27 INFO]: [ArirangJS] Arirang Arirang Arariyo~
+|}
+
+다음시간에는 본격적으로 아리랑JS에 대해 알아볼 계획입니다!
+다음시간에 뵈요!

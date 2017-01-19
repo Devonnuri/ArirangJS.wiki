@@ -2,5 +2,6 @@
 * Korean(한국어)
 # [[1. ArirangJS에 오신것을 환영합니다! (KR)|ArirangJS에 오신것을 환영합니다!]]
 # [[2. 시작하기 (KR)|시작하기]]
+# [[3. Hello World! (KR)|Hello World!]]
 * English(영어)
 # [[1. Welcome to ArirangJS! (EN)|Welcome to ArirangJS!]]
